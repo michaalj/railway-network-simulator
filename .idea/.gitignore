@@ -1,0 +1,23 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### Java ###
+*.class
+*.jar
+*.war
+target/
+
+### macOS ###
+.DS_Store
+**/.DS_Store
+
+### Project-specific ###
+*.txt
