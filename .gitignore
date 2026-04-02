@@ -1,7 +1,3 @@
-# Default ignored files
-/shelf/
-/workspace.xml
-
 ### IntelliJ IDEA ###
 .idea/
 *.iws
@@ -20,4 +16,4 @@ target/
 **/.DS_Store
 
 ### Project-specific ###
-*.txt
+AppState.txt
